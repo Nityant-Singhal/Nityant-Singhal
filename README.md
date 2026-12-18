@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Nityant Singhal
+
+Student turning self-thought ideas into AI-built tools for ease and higher productivity.
+
+## 🚀 Featured Projects
+- **[Mob Rules — 3D Urban .io Game](https://github.com/Nityant-Singhal/mob-rules-3d)** ([Play Live](https://nityant-singhal.github.io/mob-rules-3d/))
+  - Single-file 3D crowd-battle game built with Three.js, `InstancedMesh` GPU instancing, spatial hash collisions, and procedural Web Audio.
+
+## 🔗 Links
+- GitHub: [github.com/Nityant-Singhal](https://github.com/Nityant-Singhal)
+- Instagram: [@nityant.singhal](https://www.instagram.com/nityant.singhal/)
 
 <!--
 **Nityant-Singhal/Nityant-Singhal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
