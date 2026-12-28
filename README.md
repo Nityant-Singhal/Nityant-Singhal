@@ -1,22 +1,110 @@
-# Hi, I'm Nityant Singhal
+<p align="center">
+  <img src="assets/banner.svg" alt="Nityant Singhal — Interactive Web Games, Physics Engines & AI-Built Tools" width="100%" />
+</p>
 
-Student turning self-thought ideas into AI-built tools for ease, productivity, and interactive browser games.
+<p align="center">
+  <img src="https://img.shields.io/badge/4_Flagship_Projects-F59E0B?style=flat-square&logoColor=0b1220" alt="4 Flagship Projects" />
+  <img src="https://img.shields.io/badge/8_Arcade_Games_in_PocketPlay-38BDF8?style=flat-square&logoColor=0b1220" alt="8 Arcade Games" />
+  <img src="https://img.shields.io/badge/2_Offline_Physics_PWAs-22C55E?style=flat-square&logoColor=0b1220" alt="2 Offline PWAs" />
+  <img src="https://img.shields.io/badge/Zero_Paywalls_•_Pure_Fun-1E293B?style=flat-square" alt="Zero Paywalls" />
+</p>
 
-## 🚀 Featured Projects
+<p align="center">
+  Student turning self-thought ideas into fast, polished, AI-built tools and browser games focused on ease, feel, and replayability.
+</p>
 
-- **[PocketPlay — 2D & 3D Browser Games Hub](https://github.com/Nityant-Singhal/pocketplay)** ([Play Live](https://nityant-singhal.github.io/pocketplay/))
-  - Zero-build arcade hub featuring 8 standalone HTML games (*Mob Rush*, *Iron Gambit* Chess, *Crown Clash* Ludo, *Empire Rush*, *Venom Ascent*, *Gravity Drop*, *Dune Sprint*, and *Neon Grid*) with smart AI, 2D/3D themes, clocks, Elo, and localStorage career tracking.
-- **[Mob Rules — 3D Urban .io Game](https://github.com/Nityant-Singhal/mob-rules-3d)** ([Play Live](https://nityant-singhal.github.io/mob-rules-3d/))
-  - Single-file 3D crowd-battle game built with Three.js, InstancedMesh GPU instancing, spatial hash collisions, and procedural Web Audio.
+---
 
-## 🎮 Additional Builds (Private Repositories)
+## Featured Showcase
 
-- **Apex Overdrive — 3D Arcade Hypercar Racing PWA** *(Private)*
-  - Cross-platform TypeScript + Three.js racing PWA featuring 12 hypercars, 6 global circuits, 4-tier nitro & Shockwave physics, TouchDrive/Manual controls, custom GLSL shaders, and synthesized Web Audio.
-- **Climb Canyon Apex — 2D Physics Off-Road Climbing PWA** *(Private)*
-  - Fixed 60 Hz planck (Box2D) rigid-body climbing game with 14 vehicles, 19 tuning parts, 20-level downgradeable upgrades, animated landmarks, Cup series, ghost time trials, and a never-ending non-repeating 12-zone landscape engine.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">PocketPlay — Browser Games Hub</h3>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/pocketplay/">
+          <img src="assets/pocketplay.png" alt="PocketPlay 2D & 3D Browser Games Hub" width="100%" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/pocketplay/"><img src="https://img.shields.io/badge/▶_Play_Live-22C55E?style=for-the-badge" alt="Play Live" /></a>
+        <a href="https://github.com/Nityant-Singhal/pocketplay"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github" alt="Source" /></a>
+      </p>
+      <p>Zero-build arcade hub with <strong>8 standalone HTML games</strong> (<em>Mob Rush</em>, <em>Iron Gambit</em> Chess, <em>Crown Clash</em> Ludo, <em>Empire Rush</em>, <em>Venom Ascent</em>, <em>Gravity Drop</em>, <em>Dune Sprint</em>, and <em>Neon Grid</em>), smart AI, 2D/3D themes, Elo, clocks, and persistent career tracking.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Mob Rules — 3D Urban .io Game</h3>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/mob-rules-3d/">
+          <img src="assets/mob-rules.png" alt="Mob Rules 3D Urban Crowd-Battle Game" width="100%" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/mob-rules-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-22C55E?style=for-the-badge" alt="Play Live" /></a>
+        <a href="https://github.com/Nityant-Singhal/mob-rules-3d"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github" alt="Source" /></a>
+      </p>
+      <p>Single-file 3D urban crowd-battle game engineered with <strong>Three.js</strong>, <code>InstancedMesh</code> GPU instancing, spatial-hash collision detection, and synthesized Web Audio sound effects.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Apex Overdrive — 3D Racing PWA</h3>
+      <p align="center">
+        <img src="assets/apex-overdrive.png" alt="Apex Overdrive 3D Arcade Racing PWA" width="100%" />
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/🔒_Private_Build-475569?style=for-the-badge" alt="Private Build" />
+        <img src="https://img.shields.io/badge/Three.js_•_GLSL-3178C6?style=for-the-badge" alt="Three.js GLSL" />
+      </p>
+      <p>Cross-platform 3D hypercar racing PWA with <strong>12 cars</strong>, <strong>6 global circuits</strong>, 4-tier nitro &amp; Shockwave physics, dual TouchDrive/Manual controls, custom GLSL shaders, and synthesized Web Audio — packed under 1 MB.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Climb Canyon Apex — 2D Physics PWA</h3>
+      <p align="center">
+        <img src="assets/climb-canyon.png" alt="Climb Canyon Apex 2D Box2D Off-Road Climbing PWA" width="100%" />
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/🔒_Private_Build-475569?style=for-the-badge" alt="Private Build" />
+        <img src="https://img.shields.io/badge/Box2D_•_60_Hz-F59E0B?style=for-the-badge" alt="Box2D 60Hz" />
+      </p>
+      <p>Rigid-body off-road climber built with <strong>planck (Box2D)</strong> at fixed 60 Hz: <strong>14 vehicles</strong>, <strong>19 tuning parts</strong>, 20-level downgradeable upgrades, animated landmarks, Cup series, ghost replays, and a non-repeating <strong>12-zone endless world engine</strong>.</p>
+    </td>
+  </tr>
+</table>
 
-## 🔗 Links
+---
 
-- GitHub: [github.com/Nityant-Singhal](https://github.com/Nityant-Singhal)
-- Instagram: [@nityant.singhal](https://www.instagram.com/nityant.singhal/)
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Box2D_Physics-F59E0B?style=for-the-badge&logoColor=white" alt="Box2D" />
+  <img src="https://img.shields.io/badge/HTML5_Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas" />
+  <img src="https://img.shields.io/badge/Vite_PWA-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite PWA" />
+  <img src="https://img.shields.io/badge/Web_Audio_API-0EA5E9?style=for-the-badge" alt="Web Audio API" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+</p>
+
+---
+
+## How I Build
+
+| 01 · Idea | 02 · Craft & Physics | 03 · Ship Fast |
+| :--- | :--- | :--- |
+| Start from a crisp player or user problem and skip fluff. | Build tight 60 Hz mechanics, procedural audio, and clean eye-comfortable UI. | Package tiny offline-ready builds with tests and zero paywalls. |
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/Nityant-Singhal"><img src="https://img.shields.io/badge/GitHub-Nityant--Singhal-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/nityant.singhal/"><img src="https://img.shields.io/badge/Instagram-@nityant.singhal-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:nityant1234.singhalabcd@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <sub>© 2026 Nityant Singhal · Turning curiosity into playable, useful software.</sub>
+</p>
