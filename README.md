@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/6_Flagship_Projects-F59E0B?style=flat-square&logoColor=0b1220" alt="6 Flagship Projects" />
+  <img src="https://img.shields.io/badge/7_Flagship_Projects-F59E0B?style=flat-square&logoColor=0b1220" alt="7 Flagship Projects" />
   <img src="https://img.shields.io/badge/8_Arcade_Games_in_PocketPlay-38BDF8?style=flat-square&logoColor=0b1220" alt="8 Arcade Games" />
-  <img src="https://img.shields.io/badge/4_Offline_Game_PWAs-22C55E?style=flat-square&logoColor=0b1220" alt="4 Offline Game PWAs" />
+  <img src="https://img.shields.io/badge/5_Offline_Game_PWAs-22C55E?style=flat-square&logoColor=0b1220" alt="5 Offline Game PWAs" />
   <img src="https://img.shields.io/badge/Zero_Paywalls_•_Pure_Fun-1E293B?style=flat-square" alt="Zero Paywalls" />
 </p>
 
@@ -16,6 +16,25 @@
 ---
 
 ## Featured Showcase
+
+<table width="100%">
+  <tr>
+    <td width="100%" valign="top">
+      <h3 align="center">Crazy Beach Ride — 3D Off-Road Kart Combat Racer PWA</h3>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/crazy-beach-ride/">
+          <img src="assets/crazy-beach-ride.png" alt="Crazy Beach Ride 3D Off-Road Kart Combat Racer PWA" width="88%" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/crazy-beach-ride/"><img src="https://img.shields.io/badge/▶_Play_Live-22C55E?style=for-the-badge" alt="Play Live" /></a>
+        <a href="https://github.com/Nityant-Singhal/crazy-beach-ride"><img src="https://img.shields.io/badge/Source-1E293B?style=for-the-badge&logo=github" alt="Source" /></a>
+        <img src="https://img.shields.io/badge/Three.js_•_GLSL-3178C6?style=for-the-badge" alt="Three.js GLSL" />
+      </p>
+      <p align="center">Built by <strong>Nityant Singhal</strong> — 3D off-road kart combat racer inspired by arcade buggy racers: closed-loop Catmull-Rom spline physics, 4-corner hover suspension, 3-tier drift Mini-Turbo, <strong>12 customizable vehicles</strong> (4 finishes &amp; 5 decals), <strong>8 drivers with signature abilities</strong>, <strong>27 data-driven powerups</strong> (<em>Night Bat</em>, <em>Big Bang</em>, <em>Shield</em>, <em>Cure</em>, <em>Warp Autopilot</em> &amp; more), <strong>8-card deck builder</strong>, <strong>4 themed circuits</strong>, 3 game modes, and synthesized Web Audio.</p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
