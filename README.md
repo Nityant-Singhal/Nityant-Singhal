@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/4_Flagship_Projects-F59E0B?style=flat-square&logoColor=0b1220" alt="4 Flagship Projects" />
+  <img src="https://img.shields.io/badge/6_Flagship_Projects-F59E0B?style=flat-square&logoColor=0b1220" alt="6 Flagship Projects" />
   <img src="https://img.shields.io/badge/8_Arcade_Games_in_PocketPlay-38BDF8?style=flat-square&logoColor=0b1220" alt="8 Arcade Games" />
-  <img src="https://img.shields.io/badge/2_Offline_Physics_PWAs-22C55E?style=flat-square&logoColor=0b1220" alt="2 Offline PWAs" />
+  <img src="https://img.shields.io/badge/4_Offline_Game_PWAs-22C55E?style=flat-square&logoColor=0b1220" alt="4 Offline Game PWAs" />
   <img src="https://img.shields.io/badge/Zero_Paywalls_•_Pure_Fun-1E293B?style=flat-square" alt="Zero Paywalls" />
 </p>
 
@@ -68,6 +68,30 @@
         <img src="https://img.shields.io/badge/Box2D_•_60_Hz-F59E0B?style=for-the-badge" alt="Box2D 60Hz" />
       </p>
       <p>Rigid-body off-road climber built with <strong>planck (Box2D)</strong> at fixed 60 Hz: <strong>14 vehicles</strong>, <strong>19 tuning parts</strong>, 20-level downgradeable upgrades, animated landmarks, Cup series, ghost replays, and a non-repeating <strong>12-zone endless world engine</strong>.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Starfall Vanguard — 2D Roguelite PWA</h3>
+      <p align="center">
+        <img src="assets/starfall-vanguard.png" alt="Starfall Vanguard 2D Orbital Action Roguelite PWA" width="100%" />
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/🔒_Private_Build-475569?style=for-the-badge" alt="Private Build" />
+        <img src="https://img.shields.io/badge/Canvas_•_Web_Audio-0EA5E9?style=for-the-badge" alt="Canvas Web Audio" />
+      </p>
+      <p>High-craft 2D orbital action arena roguelite PWA built at fixed 60 Hz with spatial-hash collisions: <strong>6 pilots</strong>, <strong>8 weapons &amp; 4 evolutions</strong>, <strong>3 biomes</strong>, multi-phase bosses, Hangar meta-upgrades, and synthesized Web Audio — under 50 KB gzipped.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Citadel Tide — 3D Tower Defense PWA</h3>
+      <p align="center">
+        <img src="assets/citadel-tide.png" alt="Citadel Tide 3D Sunlit Island Tower Defense PWA" width="100%" />
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/🔒_Private_Build-475569?style=for-the-badge" alt="Private Build" />
+        <img src="https://img.shields.io/badge/Three.js_•_GLSL-3178C6?style=for-the-badge" alt="Three.js GLSL" />
+      </p>
+      <p>Sunlit 3D island tower defense PWA powered by <strong>Three.js</strong> and custom <strong>GLSL ocean &amp; sky shaders</strong>: <strong>6 branching Tier-3 towers</strong>, <strong>3 handcrafted islands</strong>, 9 enemy types, 3 bosses, active spells, Endless mode, and procedural Web Audio.</p>
     </td>
   </tr>
 </table>
