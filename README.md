@@ -3,15 +3,26 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/10_Public_Repos-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=091229" alt="10 Public Repos" />
-  <img src="https://img.shields.io/badge/8_Live_Web_Apps-0F172A?style=flat-square&color=0F172A&labelColor=091229" alt="8 Live Web Apps" />
+  <img src="https://img.shields.io/badge/11_Public_Repos-0F172A?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=091229" alt="11 Public Repos" />
+  <img src="https://img.shields.io/badge/9_Live_Web_Apps-0F172A?style=flat-square&color=0F172A&labelColor=091229" alt="9 Live Web Apps" />
   <img src="https://img.shields.io/badge/5_Offline_Game_PWAs-0F172A?style=flat-square&color=0F172A&labelColor=091229" alt="5 Offline Game PWAs" />
-  <img src="https://img.shields.io/badge/8_Games_in_PocketPlay-0F172A?style=flat-square&color=0F172A&labelColor=091229" alt="8 Games in PocketPlay" />
   <img src="https://img.shields.io/badge/Zero_Paywalls_•_No_Trackers-0F172A?style=flat-square&color=0F172A&labelColor=091229" alt="Zero Paywalls" />
 </p>
 
 <p align="center">
-  <em>Under quiet skies, turning self-thought ideas into fast, tactile browser games, physics engines, and calm AI-built tools.</em>
+  <em>Under quiet skies — crafting fast, tactile browser games, rigid-body physics engines, and calm, useful web tools.</em>
+</p>
+
+<p align="center">
+  <a href="https://nityant-singhal.github.io/"><strong>✦ Open Playable Arcade</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-featured-constellation--all-9-live-apps">✧ Showcase</a>
+  &nbsp;·&nbsp;
+  <a href="#-complete-public-repository-atlas">⋆ All 11 Repos</a>
+  &nbsp;·&nbsp;
+  <a href="#-instruments">🔭 Instruments</a>
+  &nbsp;·&nbsp;
+  <a href="#-connect">📡 Connect</a>
 </p>
 
 <p align="center">
@@ -21,14 +32,33 @@
 <h2 align="center">✦ Observatory Snapshot</h2>
 
 <p align="center">
-  <img src="assets/sky-atlas.svg" alt="Observatory Snapshot — 10 public repositories, 8 live shipped web apps, 5 offline game PWAs, and code spectrum across TypeScript, HTML, JavaScript, and CSS" width="100%" />
+  <img src="assets/sky-atlas.svg" alt="Observatory Snapshot — 11 public repositories, 9 live shipped web apps, 5 offline game PWAs, and code spectrum across TypeScript, HTML, JavaScript, and CSS" width="100%" />
 </p>
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
-<h2 align="center">✧ Featured Constellation · All 8 Live Apps</h2>
+<h2 align="center">✧ Featured Constellation · All 9 Live Apps</h2>
+
+<table width="100%">
+  <tr>
+    <td width="100%" valign="top">
+      <h3 align="center">Bash Blitz 3D — Night Broadcast T20 Cricket</h3>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/bash-blitz-3d/">
+          <img src="assets/bash-blitz.png" alt="Bash Blitz 3D — Night Stadium T20 Cricket" width="88%" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://nityant-singhal.github.io/bash-blitz-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-FF5E14?style=for-the-badge&logoColor=white" alt="Play Live" /></a>
+        <a href="https://github.com/Nityant-Singhal/bash-blitz-3d"><img src="https://img.shields.io/badge/Source-0F172A?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Source" /></a>
+        <img src="https://img.shields.io/badge/New_Launch_•_Three.js-091229?style=for-the-badge&color=091229" alt="New Launch Three.js" />
+      </p>
+      <p align="center">Authentic 3D night-stadium T20 cricket with comfortable on-screen <strong>LOFT</strong>, <strong>DRIVE</strong>, <strong>BLOCK</strong> &amp; <strong>LOFT LOCK</strong> controls, <strong>5 shot styles</strong> (<em>Classic, Cover, Pull, Sweep, Helicopter</em>), live <strong>Inswing/Outswing</strong> slider with curved 3D delivery preview, <strong>Over/Round</strong> wicket toggle, giant live <strong>Jumbotron scoreboard</strong>, non-striker batter, <strong>standing animated umpire</strong>, <strong>Hawk-Eye DRS</strong>, 8 franchises &amp; procedural Web Audio.</p>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -42,7 +72,7 @@
       <p align="center">
         <a href="https://nityant-singhal.github.io/drishti/"><img src="https://img.shields.io/badge/▶_Open_Live-10B981?style=for-the-badge&logoColor=white" alt="Open Live" /></a>
         <a href="https://github.com/Nityant-Singhal/drishti"><img src="https://img.shields.io/badge/Source-0F172A?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Source" /></a>
-        <img src="https://img.shields.io/badge/New_•_Dec_30-091229?style=for-the-badge&color=091229" alt="New Dec 30" />
+        <img src="https://img.shields.io/badge/Zero_Dep-1E293B?style=for-the-badge" alt="Zero Dep" />
       </p>
       <p>Zero-dependency, installable eye-care break app with no scores or guilt: <strong>7 guided 90-second exercises</strong> (<em>Horizon Shift</em>, <em>Firefly Drift</em>, <em>Lotus Blink</em>, <em>Starlight Compass</em>, <em>Depth Weaver</em>, <em>Peripheral Bloom</em> &amp; <em>Warm Palming</em>), <strong>4 routines + custom flow builder</strong>, Chimes/Voice/Visual cues, auto-pause &amp; Wake Lock, 12-week heatmap, and 3 calm themes.</p>
     </td>
@@ -134,7 +164,7 @@
         <a href="https://github.com/Nityant-Singhal/pocketplay"><img src="https://img.shields.io/badge/Source-0F172A?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Source" /></a>
         <img src="https://img.shields.io/badge/8_HTML_Games-1E293B?style=for-the-badge" alt="8 HTML Games" />
       </p>
-      <p>Zero-build arcade hub with <strong>8 standalone HTML games</strong> (<em>Mob Rush</em>, <em>Iron Gambit</em> Chess, <em>Crown Clash</em> Ludo, <em>Empire Rush</em>, <em>Venom Ascent</em>, <em>Gravity Drop</em>, <em>Dune Sprint</em> &amp; <em>Neon Grid</em>), smart AI, 2D/3D themes, Elo, clocks, and persistent career tracking.</p>
+      <p>Zero-build arcade hub with <strong>8 standalone HTML games</strong> (<em>Mob Rush</em>, <em>Iron Gambit</em> Chess, <em>Crown Clash</em> Ludo, <em>Empire Rush</em>, <em>Venom Ascent</em>, <em>Gravity Drop</em>, <em>Dune Sprint</em> &amp; <em>Neon Grid</em>), smart bots, 2D/3D themes, Elo, clocks, and persistent career tracking.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">Mob Rules — 3D Urban .io Game</h3>
@@ -159,15 +189,16 @@
 
 <h2 align="center">⋆ Complete Public Repository Atlas</h2>
 
-<p align="center"><sub>Every public repository on <code>@Nityant-Singhal</code> (10 / 10), sorted newest first.</sub></p>
+<p align="center"><sub>Every public repository on <code>@Nityant-Singhal</code> (11 / 11), sorted newest first.</sub></p>
 
 | Repository | Type | Primary Stack | Created | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| [**drishti**](https://github.com/Nityant-Singhal/drishti) | Wellness Web App | JavaScript · CSS · Web Audio | 2026-12-30 | [Live](https://nityant-singhal.github.io/drishti/) · [Repo](https://github.com/Nityant-Singhal/drishti) |
+| [**bash-blitz-3d**](https://github.com/Nityant-Singhal/bash-blitz-3d) | 3D Night Cricket | HTML · Three.js · Web Audio | 2026-12-30 | [Live](https://nityant-singhal.github.io/bash-blitz-3d/) · [Repo](https://github.com/Nityant-Singhal/bash-blitz-3d) |
+| [**drishti**](https://github.com/Nityant-Singhal/drishti) | Calm Eye-Care App | JavaScript · CSS · Web Audio | 2026-12-30 | [Live](https://nityant-singhal.github.io/drishti/) · [Repo](https://github.com/Nityant-Singhal/drishti) |
 | [**crazy-beach-ride**](https://github.com/Nityant-Singhal/crazy-beach-ride) | 3D Kart Combat PWA | TypeScript · Three.js · GLSL | 2026-12-29 | [Live](https://nityant-singhal.github.io/crazy-beach-ride/) · [Repo](https://github.com/Nityant-Singhal/crazy-beach-ride) |
 | [**citadel-tide**](https://github.com/Nityant-Singhal/citadel-tide) | 3D Tower Defense PWA | TypeScript · Three.js · GLSL | 2026-12-29 | [Live](https://nityant-singhal.github.io/citadel-tide/) · [Repo](https://github.com/Nityant-Singhal/citadel-tide) |
 | [**starfall-vanguard**](https://github.com/Nityant-Singhal/starfall-vanguard) | 2D Roguelite PWA | TypeScript · Canvas 2D | 2026-12-29 | [Live](https://nityant-singhal.github.io/starfall-vanguard/) · [Repo](https://github.com/Nityant-Singhal/starfall-vanguard) |
-| [**nityant-singhal.github.io**](https://github.com/Nityant-Singhal/nityant-singhal.github.io) | Pages Root Redirect | HTML | 2026-12-29 | [Site](https://nityant-singhal.github.io/) · [Repo](https://github.com/Nityant-Singhal/nityant-singhal.github.io) |
+| [**nityant-singhal.github.io**](https://github.com/Nityant-Singhal/nityant-singhal.github.io) | Observatory Arcade Hub | HTML · CSS · Canvas | 2026-12-29 | [Hub](https://nityant-singhal.github.io/) · [Repo](https://github.com/Nityant-Singhal/nityant-singhal.github.io) |
 | [**climb-canyon-apex**](https://github.com/Nityant-Singhal/climb-canyon-apex) | 2D Physics Climber PWA | TypeScript · Box2D | 2026-12-28 | [Live](https://nityant-singhal.github.io/climb-canyon-apex/) · [Repo](https://github.com/Nityant-Singhal/climb-canyon-apex) |
 | [**apex-overdrive**](https://github.com/Nityant-Singhal/apex-overdrive) | 3D Hypercar Racer PWA | TypeScript · Three.js · GLSL | 2026-12-27 | [Live](https://nityant-singhal.github.io/apex-overdrive/) · [Repo](https://github.com/Nityant-Singhal/apex-overdrive) |
 | [**pocketplay**](https://github.com/Nityant-Singhal/pocketplay) | 8-Game Arcade Hub | HTML · CSS · JavaScript | 2026-12-22 | [Live](https://nityant-singhal.github.io/pocketplay/) · [Repo](https://github.com/Nityant-Singhal/pocketplay) |
@@ -196,7 +227,7 @@
 
 | 01 · Spark | 02 · Orbit & Craft | 03 · Ship Clean |
 | :--- | :--- | :--- |
-| Start from a crisp human need or playful mechanic — skip clutter and dark patterns. | Tune fixed 60 Hz physics, procedural audio, and calm eye-comfortable night palettes. | Package lean static builds and PWAs with zero paywalls and zero trackers. |
+| Start from a crisp human need or playful mechanic — skip clutter and dark patterns. | Tune fixed 60 Hz physics, procedural audio, and calm eye-comfortable night palettes. | Package lean static builds and PWAs with zero ads, zero paywalls, and zero trackers. |
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -205,6 +236,7 @@
 <h2 align="center">✧ Connect</h2>
 
 <p align="center">
+  <a href="https://nityant-singhal.github.io/"><img src="https://img.shields.io/badge/Play_Arcade-Observatory_Hub-0F172A?style=for-the-badge&logoColor=FDE68A" alt="Observatory Arcade" /></a>
   <a href="https://github.com/Nityant-Singhal"><img src="https://img.shields.io/badge/GitHub-Nityant--Singhal-0F172A?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="GitHub" /></a>
   <a href="https://www.instagram.com/nityant.singhal/"><img src="https://img.shields.io/badge/Instagram-@nityant.singhal-0F172A?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" /></a>
   <a href="mailto:nityant1234.singhalabcd@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-0F172A?style=for-the-badge&logo=gmail&logoColor=7DD3FC" alt="Email" /></a>

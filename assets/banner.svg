@@ -363,6 +363,8 @@
   <line x1="905" y1="166" x2="890" y2="222" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1.05" stroke-dasharray="2 3"/>
   <line x1="905" y1="166" x2="998" y2="202" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1.05" stroke-dasharray="2 3"/>
   <line x1="1032" y1="148" x2="998" y2="202" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1.05" stroke-dasharray="2 3"/>
+  <line x1="720" y1="112" x2="768" y2="178" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1.05" stroke-dasharray="2 3"/>
+  <line x1="720" y1="112" x2="836" y2="132" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1.05" stroke-dasharray="2 3"/>
 
   <circle cx="768" cy="178" r="8.96" fill="#6EE7B7" fill-opacity="0.14"/>
   <circle cx="768" cy="178" r="3.2" fill="#6EE7B7"/>
@@ -388,6 +390,9 @@
   <circle cx="998" cy="202" r="7" fill="#BAE6FD" fill-opacity="0.14"/>
   <circle cx="998" cy="202" r="2.5" fill="#BAE6FD"/>
   <circle cx="998" cy="202" r="1.13" fill="#FFFFFF"/>
+  <circle cx="720" cy="112" r="8.96" fill="#FFBE26" fill-opacity="0.14"/>
+  <circle cx="720" cy="112" r="3.2" fill="#FFBE26"/>
+  <circle cx="720" cy="112" r="1.44" fill="#FFFFFF"/>
 
   <g>
     <circle cx="1094" cy="86" r="12.65" fill="url(#starGlowCyan)"/>
@@ -411,7 +416,7 @@
   </g>
 
     <!-- Subtle constellation chart label -->
-    <text x="1136" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#94A3B8" fill-opacity="0.72">RA 20h 26m  ·  DEC +28°  ·  8 SHIPPED APPS</text>
+    <text x="1136" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#94A3B8" fill-opacity="0.72">RA 20h 26m  ·  DEC +28°  ·  9 SHIPPED APPS</text>
 
     <!-- Far mountain ridge & calm horizon silhouettes -->
     <path d="M0 282 Q120 250 245 268 T520 246 T785 264 T1015 236 T1200 256 L1200 340 L0 340 Z" fill="#0B1630" fill-opacity="0.82"/>
@@ -448,7 +453,7 @@
 
       <text x="0" y="138" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="900" letter-spacing="1.6" fill="#F8FAFC">NITYANT SINGHAL</text>
       <rect x="0" y="156" width="540" height="3" rx="1.5" fill="url(#accentRule)"/>
-      <text x="0" y="194" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600" letter-spacing="0.45" fill="#CBD5E1">Student  •  Web Games, Physics Engines &amp; Calm AI-Built Tools</text>
+      <text x="0" y="194" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600" letter-spacing="0.45" fill="#CBD5E1">Student  •  Web Games, Physics Engines &amp; Calm Web Tools</text>
 
       <!-- Starlight Chips -->
       <g transform="translate(0, 218)">
