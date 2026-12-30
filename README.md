@@ -44,18 +44,18 @@
 <table width="100%">
   <tr>
     <td width="100%" valign="top">
-      <h3 align="center">Bash Blitz 3D — Night Broadcast T20 Cricket</h3>
+      <h3 align="center">Big Bash Cricket 3D — BBL|16 &amp; WBBL|12 (2026–27)</h3>
       <p align="center">
         <a href="https://nityant-singhal.github.io/bash-blitz-3d/">
-          <img src="assets/bash-blitz.png" alt="Bash Blitz 3D — Night Stadium T20 Cricket" width="88%" />
+          <img src="assets/bash-blitz.png" alt="Big Bash Cricket 3D — BBL|16 & WBBL|12" width="88%" />
         </a>
       </p>
       <p align="center">
-        <a href="https://nityant-singhal.github.io/bash-blitz-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-FF5E14?style=for-the-badge&logoColor=white" alt="Play Live" /></a>
+        <a href="https://nityant-singhal.github.io/bash-blitz-3d/"><img src="https://img.shields.io/badge/▶_Play_Live-FFE033?style=for-the-badge&logoColor=0B1018" alt="Play Live" /></a>
         <a href="https://github.com/Nityant-Singhal/bash-blitz-3d"><img src="https://img.shields.io/badge/Source-0F172A?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Source" /></a>
-        <img src="https://img.shields.io/badge/New_Launch_•_Three.js-091229?style=for-the-badge&color=091229" alt="New Launch Three.js" />
+        <img src="https://img.shields.io/badge/BBL|16_•_WBBL|12-091229?style=for-the-badge&color=091229" alt="BBL and WBBL" />
       </p>
-      <p align="center">Authentic 3D night-stadium T20 cricket with comfortable on-screen <strong>LOFT</strong>, <strong>DRIVE</strong>, <strong>BLOCK</strong> &amp; <strong>LOFT LOCK</strong> controls, <strong>5 shot styles</strong> (<em>Classic, Cover, Pull, Sweep, Helicopter</em>), live <strong>Inswing/Outswing</strong> slider with curved 3D delivery preview, <strong>Over/Round</strong> wicket toggle, giant live <strong>Jumbotron scoreboard</strong>, non-striker batter, <strong>standing animated umpire</strong>, <strong>Hawk-Eye DRS</strong>, 8 franchises &amp; procedural Web Audio.</p>
+      <p align="center">Authentic <strong>Men's (BBL|16) &amp; Women's (WBBL|12) 2026–27</strong> 3D cricket with all <strong>8 real franchises</strong>, matching colored pads &amp; back-of-jersey player names/numbers, <strong>7 match formats</strong> (<em>2 Ov · 5 Ov · 10 Ov · 100 Balls · 20 Ov · 50 Ov · Test Match</em>), live circular <strong>Field Radar</strong>, 5-wedge <strong>Bowling Fan Wheel</strong>, true <strong>Spin &amp; Swing physics</strong>, side-on crease movement, <strong>unlimited Lofts</strong>, <strong>RUN</strong> button &amp; Hawk-Eye DRS.</p>
     </td>
   </tr>
 </table>
@@ -193,7 +193,7 @@
 
 | Repository | Type | Primary Stack | Created | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| [**bash-blitz-3d**](https://github.com/Nityant-Singhal/bash-blitz-3d) | 3D Night Cricket | HTML · Three.js · Web Audio | 2026-12-30 | [Live](https://nityant-singhal.github.io/bash-blitz-3d/) · [Repo](https://github.com/Nityant-Singhal/bash-blitz-3d) |
+| [**bash-blitz-3d**](https://github.com/Nityant-Singhal/bash-blitz-3d) | BBL/WBBL 3D Cricket | HTML · JS · Three.js | 2026-12-30 | [Live](https://nityant-singhal.github.io/bash-blitz-3d/) · [Repo](https://github.com/Nityant-Singhal/bash-blitz-3d) |
 | [**drishti**](https://github.com/Nityant-Singhal/drishti) | Calm Eye-Care App | JavaScript · CSS · Web Audio | 2026-12-30 | [Live](https://nityant-singhal.github.io/drishti/) · [Repo](https://github.com/Nityant-Singhal/drishti) |
 | [**crazy-beach-ride**](https://github.com/Nityant-Singhal/crazy-beach-ride) | 3D Kart Combat PWA | TypeScript · Three.js · GLSL | 2026-12-29 | [Live](https://nityant-singhal.github.io/crazy-beach-ride/) · [Repo](https://github.com/Nityant-Singhal/crazy-beach-ride) |
 | [**citadel-tide**](https://github.com/Nityant-Singhal/citadel-tide) | 3D Tower Defense PWA | TypeScript · Three.js · GLSL | 2026-12-29 | [Live](https://nityant-singhal.github.io/citadel-tide/) · [Repo](https://github.com/Nityant-Singhal/citadel-tide) |
