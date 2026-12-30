@@ -55,7 +55,7 @@
         <a href="https://github.com/Nityant-Singhal/bash-blitz-3d"><img src="https://img.shields.io/badge/Source-0F172A?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="Source" /></a>
         <img src="https://img.shields.io/badge/BBL|16_•_WBBL|12-091229?style=for-the-badge&color=091229" alt="BBL and WBBL" />
       </p>
-      <p align="center">Authentic <strong>Men's (BBL|16) &amp; Women's (WBBL|12) 2026–27</strong> 3D cricket with all <strong>8 real franchises</strong>, matching colored pads &amp; back-of-jersey player names/numbers, <strong>7 match formats</strong> (<em>2 Ov · 5 Ov · 10 Ov · 100 Balls · 20 Ov · 50 Ov · Test Match</em>), live circular <strong>Field Radar</strong>, 5-wedge <strong>Bowling Fan Wheel</strong>, true <strong>Spin &amp; Swing physics</strong>, side-on crease movement, <strong>unlimited Lofts</strong>, <strong>RUN</strong> button &amp; Hawk-Eye DRS.</p>
+      <p align="center">Realistic <strong>Men's (BBL|16) &amp; Women's (WBBL|12) 2026–27</strong> 3D cricket featuring mowed turf, clay pitch, articulated players with ridged pads &amp; contact shadows, <strong>16 complete Playing XIs (176 real players)</strong>, mirrored <strong>LHB vs RHB</strong> stances, opener/next-batter/next-bowler selectors, physical running between wickets, separated <strong>Spin &amp; Swing</strong> controls with a continuous <strong>GOOD → PERFECT ★</strong> meter, <strong>unlimited Lofts</strong>, <strong>7 formats</strong> (<em>2 Ov to Test Match</em>) &amp; <strong>5 difficulty levels</strong>.</p>
     </td>
   </tr>
 </table>
