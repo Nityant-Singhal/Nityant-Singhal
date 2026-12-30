@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="divL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="divR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="14" x2="562" y2="14" stroke="url(#divL)" stroke-width="1.2"/>
+  <line x1="638" y1="14" x2="1180" y2="14" stroke="url(#divR)" stroke-width="1.2"/>
+  <circle cx="576" cy="14" r="1.8" fill="#818CF8" fill-opacity="0.85"/>
+  <circle cx="624" cy="14" r="1.8" fill="#818CF8" fill-opacity="0.85"/>
+  <path d="M 600 4 Q 601.8 12.2 610 14 Q 601.8 15.8 600 24 Q 598.2 15.8 590 14 Q 598.2 12.2 600 4 Z" fill="#38BDF8"/>
+  <circle cx="600" cy="14" r="2.2" fill="#FDE68A"/>
+</svg>
